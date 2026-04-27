@@ -1,0 +1,22 @@
+{
+  "pack": "matchatro_dark_fantasy_core_v1",
+  "version": 1,
+  "source": "user-provided screenshot analysis",
+  "assets": [
+    {"id": "token_fire", "type": "icon", "path": "assets/game_ready/icons/token_fire.svg", "usage": "board_token", "size": [128, 128]},
+    {"id": "token_ice", "type": "icon", "path": "assets/game_ready/icons/token_ice.svg", "usage": "board_token", "size": [128, 128]},
+    {"id": "token_nature", "type": "icon", "path": "assets/game_ready/icons/token_nature.svg", "usage": "board_token", "size": [128, 128]},
+    {"id": "token_heart", "type": "icon", "path": "assets/game_ready/icons/token_heart.svg", "usage": "board_token", "size": [128, 128]},
+    {"id": "token_shield", "type": "icon", "path": "assets/game_ready/icons/token_shield.svg", "usage": "board_token", "size": [128, 128]},
+    {"id": "token_crown", "type": "icon", "path": "assets/game_ready/icons/token_crown.svg", "usage": "board_token", "size": [128, 128]},
+    {"id": "asset_breakdown", "type": "doc", "path": "assets/game_ready/asset_breakdown.md", "usage": "art_bible"},
+    {"id": "subagent_plan", "type": "doc", "path": "assets/game_ready/subagents/subagent_plan.md", "usage": "production_pipeline"}
+  ],
+  "export_targets": [
+    {"format": "png", "sizes": [32, 64, 128]},
+    {"format": "webp", "sizes": [128]},
+    {"format": "svg", "sizes": [128]}
+  ],
+  "naming": "ui_<group>_<name>_<state>_<size>",
+  "license": "project-internal"
+}
