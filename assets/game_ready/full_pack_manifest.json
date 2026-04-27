@@ -1,0 +1,740 @@
+{
+  "pack": "matchatro_dark_fantasy_full_ui_v2",
+  "version": 2,
+  "generated_by": "tools/generate_full_asset_pack.py",
+  "asset_count": 61,
+  "assets": [
+    {
+      "id": "core_combat.board_cell_frame",
+      "category": "core_combat",
+      "name": "board_cell_frame",
+      "file": "assets/game_ready/full_pack/01_core_combat__board_cell_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.board_background_panel",
+      "category": "core_combat",
+      "name": "board_background_panel",
+      "file": "assets/game_ready/full_pack/02_core_combat__board_background_panel.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_fire",
+      "category": "core_combat",
+      "name": "token_fire",
+      "file": "assets/game_ready/full_pack/03_core_combat__token_fire.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_ice",
+      "category": "core_combat",
+      "name": "token_ice",
+      "file": "assets/game_ready/full_pack/04_core_combat__token_ice.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_nature",
+      "category": "core_combat",
+      "name": "token_nature",
+      "file": "assets/game_ready/full_pack/05_core_combat__token_nature.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_heart",
+      "category": "core_combat",
+      "name": "token_heart",
+      "file": "assets/game_ready/full_pack/06_core_combat__token_heart.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_shield",
+      "category": "core_combat",
+      "name": "token_shield",
+      "file": "assets/game_ready/full_pack/07_core_combat__token_shield.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_crown",
+      "category": "core_combat",
+      "name": "token_crown",
+      "file": "assets/game_ready/full_pack/08_core_combat__token_crown.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.token_selected_ring",
+      "category": "core_combat",
+      "name": "token_selected_ring",
+      "file": "assets/game_ready/full_pack/09_core_combat__token_selected_ring.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.path_line_fx",
+      "category": "core_combat",
+      "name": "path_line_fx",
+      "file": "assets/game_ready/full_pack/10_core_combat__path_line_fx.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "core_combat.cursor_gauntlet_pointer",
+      "category": "core_combat",
+      "name": "cursor_gauntlet_pointer",
+      "file": "assets/game_ready/full_pack/11_core_combat__cursor_gauntlet_pointer.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.enemy_nameplate_frame",
+      "category": "enemy_hud",
+      "name": "enemy_nameplate_frame",
+      "file": "assets/game_ready/full_pack/12_enemy_hud__enemy_nameplate_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.enemy_hp_bar_empty",
+      "category": "enemy_hud",
+      "name": "enemy_hp_bar_empty",
+      "file": "assets/game_ready/full_pack/13_enemy_hud__enemy_hp_bar_empty.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.enemy_hp_bar_fill",
+      "category": "enemy_hud",
+      "name": "enemy_hp_bar_fill",
+      "file": "assets/game_ready/full_pack/14_enemy_hud__enemy_hp_bar_fill.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.enemy_portrait_badge_skull",
+      "category": "enemy_hud",
+      "name": "enemy_portrait_badge_skull",
+      "file": "assets/game_ready/full_pack/15_enemy_hud__enemy_portrait_badge_skull.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.enemy_level_badge_hex",
+      "category": "enemy_hud",
+      "name": "enemy_level_badge_hex",
+      "file": "assets/game_ready/full_pack/16_enemy_hud__enemy_level_badge_hex.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.next_move_forecast_panel",
+      "category": "enemy_hud",
+      "name": "next_move_forecast_panel",
+      "file": "assets/game_ready/full_pack/17_enemy_hud__next_move_forecast_panel.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.forecast_sword_icon",
+      "category": "enemy_hud",
+      "name": "forecast_sword_icon",
+      "file": "assets/game_ready/full_pack/18_enemy_hud__forecast_sword_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.forecast_shield_icon",
+      "category": "enemy_hud",
+      "name": "forecast_shield_icon",
+      "file": "assets/game_ready/full_pack/19_enemy_hud__forecast_shield_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.timer_bar_frame",
+      "category": "enemy_hud",
+      "name": "timer_bar_frame",
+      "file": "assets/game_ready/full_pack/20_enemy_hud__timer_bar_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.timer_bar_fill",
+      "category": "enemy_hud",
+      "name": "timer_bar_fill",
+      "file": "assets/game_ready/full_pack/21_enemy_hud__timer_bar_fill.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "enemy_hud.hourglass_icon_badge",
+      "category": "enemy_hud",
+      "name": "hourglass_icon_badge",
+      "file": "assets/game_ready/full_pack/22_enemy_hud__hourglass_icon_badge.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "combatants.enemy_key_art_dreadknight",
+      "category": "combatants",
+      "name": "enemy_key_art_dreadknight",
+      "file": "assets/game_ready/full_pack/23_combatants__enemy_key_art_dreadknight.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "combatants.enemy_sword_prop",
+      "category": "combatants",
+      "name": "enemy_sword_prop",
+      "file": "assets/game_ready/full_pack/24_combatants__enemy_sword_prop.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "combatants.enemy_shield_prop",
+      "category": "combatants",
+      "name": "enemy_shield_prop",
+      "file": "assets/game_ready/full_pack/25_combatants__enemy_shield_prop.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "combatants.dungeon_hall_backdrop",
+      "category": "combatants",
+      "name": "dungeon_hall_backdrop",
+      "file": "assets/game_ready/full_pack/26_combatants__dungeon_hall_backdrop.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "combatants.ambient_torch_flame_fx",
+      "category": "combatants",
+      "name": "ambient_torch_flame_fx",
+      "file": "assets/game_ready/full_pack/27_combatants__ambient_torch_flame_fx.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "results.combo_badge_frame",
+      "category": "results",
+      "name": "combo_badge_frame",
+      "file": "assets/game_ready/full_pack/28_results__combo_badge_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "results.result_stat_slot_frame",
+      "category": "results",
+      "name": "result_stat_slot_frame",
+      "file": "assets/game_ready/full_pack/29_results__result_stat_slot_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "results.result_per_element_icons",
+      "category": "results",
+      "name": "result_per_element_icons",
+      "file": "assets/game_ready/full_pack/30_results__result_per_element_icons.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.player_hp_bar_frame",
+      "category": "player_hud",
+      "name": "player_hp_bar_frame",
+      "file": "assets/game_ready/full_pack/31_player_hud__player_hp_bar_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.player_hp_fill",
+      "category": "player_hud",
+      "name": "player_hp_fill",
+      "file": "assets/game_ready/full_pack/32_player_hud__player_hp_fill.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.armor_value_panel",
+      "category": "player_hud",
+      "name": "armor_value_panel",
+      "file": "assets/game_ready/full_pack/33_player_hud__armor_value_panel.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.gold_value_panel",
+      "category": "player_hud",
+      "name": "gold_value_panel",
+      "file": "assets/game_ready/full_pack/34_player_hud__gold_value_panel.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.heart_hud_icon",
+      "category": "player_hud",
+      "name": "heart_hud_icon",
+      "file": "assets/game_ready/full_pack/35_player_hud__heart_hud_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.shield_hud_icon",
+      "category": "player_hud",
+      "name": "shield_hud_icon",
+      "file": "assets/game_ready/full_pack/36_player_hud__shield_hud_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "player_hud.coin_hud_icon",
+      "category": "player_hud",
+      "name": "coin_hud_icon",
+      "file": "assets/game_ready/full_pack/37_player_hud__coin_hud_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.equipment_panel_frame",
+      "category": "inventory",
+      "name": "equipment_panel_frame",
+      "file": "assets/game_ready/full_pack/38_inventory__equipment_panel_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.inventory_slot_frame",
+      "category": "inventory",
+      "name": "inventory_slot_frame",
+      "file": "assets/game_ready/full_pack/39_inventory__inventory_slot_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.sword_item_icon",
+      "category": "inventory",
+      "name": "sword_item_icon",
+      "file": "assets/game_ready/full_pack/40_inventory__sword_item_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.round_shield_item_icon",
+      "category": "inventory",
+      "name": "round_shield_item_icon",
+      "file": "assets/game_ready/full_pack/41_inventory__round_shield_item_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.coin_pouch_item_icon",
+      "category": "inventory",
+      "name": "coin_pouch_item_icon",
+      "file": "assets/game_ready/full_pack/42_inventory__coin_pouch_item_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.ring_item_icon",
+      "category": "inventory",
+      "name": "ring_item_icon",
+      "file": "assets/game_ready/full_pack/43_inventory__ring_item_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "inventory.magnifier_item_icon",
+      "category": "inventory",
+      "name": "magnifier_item_icon",
+      "file": "assets/game_ready/full_pack/44_inventory__magnifier_item_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "consumables.consumables_panel_frame",
+      "category": "consumables",
+      "name": "consumables_panel_frame",
+      "file": "assets/game_ready/full_pack/45_consumables__consumables_panel_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "consumables.scroll_base_icon",
+      "category": "consumables",
+      "name": "scroll_base_icon",
+      "file": "assets/game_ready/full_pack/46_consumables__scroll_base_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "consumables.fire_scroll_icon",
+      "category": "consumables",
+      "name": "fire_scroll_icon",
+      "file": "assets/game_ready/full_pack/47_consumables__fire_scroll_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "consumables.ice_scroll_icon",
+      "category": "consumables",
+      "name": "ice_scroll_icon",
+      "file": "assets/game_ready/full_pack/48_consumables__ice_scroll_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "consumables.nature_scroll_icon",
+      "category": "consumables",
+      "name": "nature_scroll_icon",
+      "file": "assets/game_ready/full_pack/49_consumables__nature_scroll_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "consumables.consumable_count_badge",
+      "category": "consumables",
+      "name": "consumable_count_badge",
+      "file": "assets/game_ready/full_pack/50_consumables__consumable_count_badge.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.mastery_strip_frame",
+      "category": "mastery",
+      "name": "mastery_strip_frame",
+      "file": "assets/game_ready/full_pack/51_mastery__mastery_strip_frame.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.mastery_element_icons",
+      "category": "mastery",
+      "name": "mastery_element_icons",
+      "file": "assets/game_ready/full_pack/52_mastery__mastery_element_icons.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.mastery_progress_minibars",
+      "category": "mastery",
+      "name": "mastery_progress_minibars",
+      "file": "assets/game_ready/full_pack/53_mastery__mastery_progress_minibars.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.stage_progress_track",
+      "category": "mastery",
+      "name": "stage_progress_track",
+      "file": "assets/game_ready/full_pack/54_mastery__stage_progress_track.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.node_dots_states",
+      "category": "mastery",
+      "name": "node_dots_states",
+      "file": "assets/game_ready/full_pack/55_mastery__node_dots_states.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.dungeon_portal_icon",
+      "category": "mastery",
+      "name": "dungeon_portal_icon",
+      "file": "assets/game_ready/full_pack/56_mastery__dungeon_portal_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.skull_milestone_icon",
+      "category": "mastery",
+      "name": "skull_milestone_icon",
+      "file": "assets/game_ready/full_pack/57_mastery__skull_milestone_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "mastery.chest_reward_icon",
+      "category": "mastery",
+      "name": "chest_reward_icon",
+      "file": "assets/game_ready/full_pack/58_mastery__chest_reward_icon.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "utility.settings_cog_button",
+      "category": "utility",
+      "name": "settings_cog_button",
+      "file": "assets/game_ready/full_pack/59_utility__settings_cog_button.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "utility.dark_gold_panel_frame_9slice",
+      "category": "utility",
+      "name": "dark_gold_panel_frame_9slice",
+      "file": "assets/game_ready/full_pack/60_utility__dark_gold_panel_frame_9slice.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    },
+    {
+      "id": "utility.typography_style_tokens",
+      "category": "utility",
+      "name": "typography_style_tokens",
+      "file": "assets/game_ready/full_pack/61_utility__typography_style_tokens.svg",
+      "format": "svg",
+      "size": [
+        512,
+        512
+      ],
+      "status": "ready_for_engine_import"
+    }
+  ]
+}
